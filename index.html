@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PermGuard — Jira Cloud Permission &amp; Config Auditor</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav">
+        <a class="brand" href="./index.html">
+          <img src="./assets/logo-144.png" alt="PermGuard logo" />
+          <span>PermGuard by ChangeGuard Labs</span>
+        </a>
+        <nav class="nav-links">
+          <a href="./docs.html">Documentation</a>
+          <a href="./privacy.html">Privacy</a>
+          <a href="./eula.html">EULA</a>
+          <a href="./support.html">Support</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="hero">
+        <span class="badge">100% Runs on Atlassian · Zero External Egress</span>
+        <h1>Audit Jira Permissions &amp; Configuration Hygiene in Seconds</h1>
+        <p>
+          PermGuard scans your Jira Cloud site for public ("Anyone") access, over-broad
+          <code>applicationRole</code> grants, deactivated users in project roles, and orphaned
+          schemes or unused custom fields — giving admins a clear 0–100 Security Score and
+          actionable remediation steps.
+        </p>
+      </section>
+
+      <section class="grid">
+        <article class="card">
+          <h3>Over-Exposure Detection</h3>
+          <p>
+            Immediately spot Critical public access grants, unrestricted logged-in user access, and
+            default user groups holding <code>ADMINISTER_PROJECTS</code> or <code>DELETE_ISSUES</code>.
+          </p>
+        </article>
+        <article class="card">
+          <h3>Inactive Users &amp; Role Sprawl</h3>
+          <p>
+            Detect deactivated accounts still assigned to project roles and bloated direct
+            administrator lists across projects.
+          </p>
+        </article>
+        <article class="card">
+          <h3>Orphaned Config Cleanup</h3>
+          <p>
+            Identify permission schemes attached to zero projects and unlocked custom fields assigned
+            to zero screens.
+          </p>
+        </article>
+        <article class="card">
+          <h3>Runs 100% Inside Atlassian</h3>
+          <p>
+            Zero external backends, zero third-party data egress, and strict
+            <code>asUser()</code> permission enforcement on every Jira REST API call.
+          </p>
+        </article>
+      </section>
+    </main>
+
+    <footer class="container footer">
+      © 2026 ChangeGuard Labs · <a href="mailto:markspancer2018@gmail.com">markspancer2018@gmail.com</a>
+    </footer>
+  </body>
+</html>

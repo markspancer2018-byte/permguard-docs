@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Documentation — PermGuard</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav">
+        <a class="brand" href="./index.html">
+          <img src="./assets/logo-144.png" alt="PermGuard logo" />
+          <span>PermGuard by ChangeGuard Labs</span>
+        </a>
+        <nav class="nav-links">
+          <a href="./docs.html">Documentation</a>
+          <a href="./privacy.html">Privacy</a>
+          <a href="./eula.html">EULA</a>
+          <a href="./support.html">Support</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container doc">
+      <h1>PermGuard Documentation</h1>
+      <h2>1. Where to Open PermGuard in Jira Cloud</h2>
+      <ul>
+        <li><strong>Global Page:</strong> Apps → <em>PermGuard Permission Auditor</em> (site-wide or single-project scans).</li>
+        <li><strong>Jira Admin Settings:</strong> Apps → <em>PermGuard Security Auditor</em>.</li>
+        <li><strong>Project Sidebar:</strong> Open any Jira project → <em>PermGuard Project Audit</em>.</li>
+      </ul>
+
+      <h2>2. Security &amp; Hygiene Checks</h2>
+      <ul>
+        <li><strong>CRITICAL (`PUBLIC_ACCESS`):</strong> Permission schemes granting <code>Anyone</code> anonymous access.</li>
+        <li><strong>CRITICAL / HIGH (`OVERBROAD_PERMISSION`):</strong> <code>applicationRole</code> ("Any logged-in user") or default groups granted Admin, Delete, Browse, or Edit permissions.</li>
+        <li><strong>HIGH (`INACTIVE_USER`):</strong> Deactivated Jira accounts still assigned to project roles.</li>
+        <li><strong>HIGH / MEDIUM (`ROLE_SPRAWL`):</strong> Broad groups or excessive direct users in the <em>Administrators</em> role.</li>
+        <li><strong>MEDIUM / LOW (`ORPHANED_CONFIG`):</strong> Unused permission schemes (0 projects) and unlocked custom fields (0 screens / no usage info).</li>
+      </ul>
+
+      <h2>3. Drift History &amp; Whitelisting</h2>
+      <p>
+        Configure intentional public scheme exceptions and group thresholds in the
+        <strong>Audit Rules &amp; Whitelist</strong> tab. Every scan logs a score snapshot in
+        <strong>Drift &amp; Scan History</strong> inside Forge KVS and supports 1-click HTML/PDF and
+        CSV exports.
+      </p>
+    </main>
+
+    <footer class="container footer">
+      © 2026 ChangeGuard Labs · <a href="mailto:markspancer2018@gmail.com">markspancer2018@gmail.com</a>
+    </footer>
+  </body>
+</html>
